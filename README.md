@@ -6,9 +6,9 @@ MCP (Model Context Protocol) server for Apache NiFi 2.2.0. Lets AI agents inspec
 
 [![Tests](https://img.shields.io/badge/tests-37%20passed-brightgreen)](tests/)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue)](pyproject.toml)
-[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![License](https://img.shields.io/github/license/Giojacke/mcp-nifipilot)](https://github.com/Giojacke/mcp-nifipilot/blob/master/LICENSE)
 [![NiFi](https://img.shields.io/badge/NiFi-2.2.0-orange)](https://nifi.apache.org)
-[![PyPI](https://img.shields.io/pypi/v/nifi-mcp)](https://pypi.org/project/nifi-mcp/)
+[![PyPI](https://img.shields.io/pypi/v/nifipilot)](https://pypi.org/project/nifipilot/)
 [![VS Code](https://img.shields.io/visual-studio-marketplace/v/CodHector.nifipilot?label=VS%20Code)](https://marketplace.visualstudio.com/items?itemName=CodHector.nifipilot)
 
 ---
@@ -73,6 +73,13 @@ Connect any MCP-compatible client to the SSE endpoint:
 ## Manual installation
 
 **Requirements:** Python 3.11+
+
+```bash
+# From PyPI
+pip install nifipilot
+```
+
+Or install from source:
 
 ```bash
 # From source
@@ -213,7 +220,8 @@ Place the stdio config at `~/.cursor/mcp.json` (global) or `.cursor/mcp.json` (p
 
 ```bash
 # Install with dev dependencies
-pip install -e ".[dev]"
+python -m pip install --upgrade pip
+python -m pip install -e . --group dev
 
 # Run tests (no live NiFi needed)
 pytest
@@ -269,4 +277,8 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for design decisions and the C4 diagrams.
 
 ## License
 
-MIT
+NiFiPilot is licensed under the MIT License.
+
+Copyright (c) 2026 Hector Giovany Valencia Londoño.
+
+See the [LICENSE](https://github.com/Giojacke/mcp-nifipilot/blob/master/LICENSE) file for details.
